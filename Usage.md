@@ -8,7 +8,7 @@ require ({path/to/lovia})
 
 ##Configuration
 
-Inside of the init.lua file is a table called `config`. In here you can change the size of the directional pad, keys it will use on pressing the buttons, virtual button hold and release colors, and default scale. Changing the `directionalPadWidth` and `directionalPadHeight` to the same values is recommended so the pad is square.
+Inside of the init.lua file is a table called `config`. In here you can change the size of the directional pad, virtual button hold and release colors, and default scale. Changing the `directionalPadWidth` and `directionalPadHeight` to the same values is recommended so the pad is square.
 
 ##lovia.createDirectionalPad(x, y, ...)
 
